@@ -1,0 +1,708 @@
+{
+  "catalog" : {
+    "coverImage" : "kitsamarketz_001.webp",
+    "subtitle" : "Кица маркет зимний",
+    "title" : "Кица маркет "
+  },
+  "gallery" : [
+    {
+      "name" : "kitsamarketz_001.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_002.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_003.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_004.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_005.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_006.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_007.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_008.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_009.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_010.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_011.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_012.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_013.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_014.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_015.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_016.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_017.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_018.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_019.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_020.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_021.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_022.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_023.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_024.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_025.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_026.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_027.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_028.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_029.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_030.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_031.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_032.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_033.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_034.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_035.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_036.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_037.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_038.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_039.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_040.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_041.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_042.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_043.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_044.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_045.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_046.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_047.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_048.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_049.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_050.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_051.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_052.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_053.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_054.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_055.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_056.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_057.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_058.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_059.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_060.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_061.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_062.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_063.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_064.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_065.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_066.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_067.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_068.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_069.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_070.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_071.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_072.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_073.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_074.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_075.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_076.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_077.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_078.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_079.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_080.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_081.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_082.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_083.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_084.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_085.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_086.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_087.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_088.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_089.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_090.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_091.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_092.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_093.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_094.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_095.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_096.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_097.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_098.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_099.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_100.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_101.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_102.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_103.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_104.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_105.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_106.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_107.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_108.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_109.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_110.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_111.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_112.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_113.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_114.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_115.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_116.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_117.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_118.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_119.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_120.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_121.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_122.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_123.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_124.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_125.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_126.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_127.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_128.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_129.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_130.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_131.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_132.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_133.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_134.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_135.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_136.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_137.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_138.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_139.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_140.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_141.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_142.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_143.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_144.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_145.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_146.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_147.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_148.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_149.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_150.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_151.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_152.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_153.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_154.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_155.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_156.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_157.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_158.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_159.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_160.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_161.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_162.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_163.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_164.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_165.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_166.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_167.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_168.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_169.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_170.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_171.webp",
+      "type" : "landscape"
+    },
+    {
+      "name" : "kitsamarketz_172.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_173.webp",
+      "type" : "portrait"
+    },
+    {
+      "name" : "kitsamarketz_174.webp",
+      "type" : "landscape"
+    }
+  ],
+  "polaroid" : {
+    "caption" : ""
+  }
+}
